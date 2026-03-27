@@ -1,0 +1,17 @@
+task_family,system_type,fault_type,success
+decision_making,single_agent,none,70.0
+decision_making,single_agent,instruction_omission,68.0
+decision_making,generator_reviewer,none,100.0
+decision_making,generator_reviewer,instruction_omission,60.0
+decision_making,generator_reviewer,message_corruption,62.0
+decision_making,manager_expert_reviewer,none,100.0
+decision_making,manager_expert_reviewer,instruction_omission,60.0
+decision_making,manager_expert_reviewer,message_corruption,70.0
+dialogue_recommendation,single_agent,none,100.0
+dialogue_recommendation,single_agent,instruction_omission,100.0
+dialogue_recommendation,generator_reviewer,none,100.0
+dialogue_recommendation,generator_reviewer,instruction_omission,100.0
+dialogue_recommendation,generator_reviewer,message_corruption,100.0
+dialogue_recommendation,manager_expert_reviewer,none,100.0
+dialogue_recommendation,manager_expert_reviewer,instruction_omission,100.0
+dialogue_recommendation,manager_expert_reviewer,message_corruption,100.0

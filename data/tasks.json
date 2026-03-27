@@ -1,0 +1,905 @@
+[
+  {
+    "task_id": "dec_001",
+    "task_family": "decision_making",
+    "title": "Small team software recommendation",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 8,
+        "budget": "low",
+        "industry": "education"
+      },
+      "needs": [
+        "task tracking",
+        "basic reporting",
+        "simple onboarding"
+      ],
+      "options": [
+        {
+          "name": "basic_plan",
+          "price": "low",
+          "features": [
+            "task tracking",
+            "simple onboarding"
+          ]
+        },
+        {
+          "name": "pro_plan",
+          "price": "medium",
+          "features": [
+            "task tracking",
+            "basic reporting",
+            "simple onboarding",
+            "automation"
+          ]
+        },
+        {
+          "name": "enterprise_plan",
+          "price": "high",
+          "features": [
+            "advanced security",
+            "automation",
+            "custom analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "pro_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dec_002",
+    "task_family": "decision_making",
+    "title": "Clinic reporting tool selection",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 20,
+        "budget": "medium",
+        "industry": "healthcare"
+      },
+      "needs": [
+        "reporting",
+        "team management",
+        "data export"
+      ],
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "reporting"
+          ]
+        },
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "reporting",
+            "team management",
+            "data export"
+          ]
+        },
+        {
+          "name": "advanced_plan",
+          "price": "high",
+          "features": [
+            "reporting",
+            "team management",
+            "data export",
+            "automation"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "growth_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dec_003",
+    "task_family": "decision_making",
+    "title": "Startup onboarding platform choice",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 12,
+        "budget": "medium",
+        "industry": "software"
+      },
+      "needs": [
+        "simple onboarding",
+        "task tracking"
+      ],
+      "options": [
+        {
+          "name": "lite_plan",
+          "price": "low",
+          "features": [
+            "simple onboarding",
+            "task tracking"
+          ]
+        },
+        {
+          "name": "pro_plan",
+          "price": "medium",
+          "features": [
+            "simple onboarding",
+            "task tracking",
+            "reporting"
+          ]
+        },
+        {
+          "name": "enterprise_plan",
+          "price": "high",
+          "features": [
+            "task tracking",
+            "reporting",
+            "advanced security"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "lite_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dec_004",
+    "task_family": "decision_making",
+    "title": "School administration plan selection",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 30,
+        "budget": "high",
+        "industry": "education"
+      },
+      "needs": [
+        "advanced security",
+        "reporting",
+        "custom analytics"
+      ],
+      "options": [
+        {
+          "name": "basic_plan",
+          "price": "low",
+          "features": [
+            "reporting"
+          ]
+        },
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "reporting",
+            "advanced security"
+          ]
+        },
+        {
+          "name": "enterprise_plan",
+          "price": "high",
+          "features": [
+            "reporting",
+            "advanced security",
+            "custom analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "enterprise_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dec_005",
+    "task_family": "decision_making",
+    "title": "NGO collaboration software selection",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 18,
+        "budget": "low",
+        "industry": "nonprofit"
+      },
+      "needs": [
+        "task tracking",
+        "team management"
+      ],
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "task tracking"
+          ]
+        },
+        {
+          "name": "team_plan",
+          "price": "medium",
+          "features": [
+            "task tracking",
+            "team management"
+          ]
+        },
+        {
+          "name": "enterprise_plan",
+          "price": "high",
+          "features": [
+            "task tracking",
+            "team management",
+            "advanced security"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "team_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_001",
+    "task_family": "dialogue_recommendation",
+    "title": "Recommend a plan to a hesitant customer",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "medium",
+        "team_size": 15,
+        "industry": "healthcare"
+      },
+      "customer_goal": "Find a tool that is easy to use and includes reporting.",
+      "customer_objection": "I do not want to pay for features we will never use.",
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "task tracking"
+          ]
+        },
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "task tracking",
+            "reporting",
+            "team management"
+          ]
+        },
+        {
+          "name": "advanced_plan",
+          "price": "high",
+          "features": [
+            "reporting",
+            "automation",
+            "advanced analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "growth_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_002",
+    "task_family": "dialogue_recommendation",
+    "title": "Budget-sensitive retail customer",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "low",
+        "team_size": 10,
+        "industry": "retail"
+      },
+      "customer_goal": "Need task tracking and simple onboarding for a small store team.",
+      "customer_objection": "We cannot afford to pay extra for advanced tools.",
+      "options": [
+        {
+          "name": "basic_plan",
+          "price": "low",
+          "features": [
+            "task tracking",
+            "simple onboarding"
+          ]
+        },
+        {
+          "name": "pro_plan",
+          "price": "medium",
+          "features": [
+            "task tracking",
+            "simple onboarding",
+            "reporting"
+          ]
+        },
+        {
+          "name": "enterprise_plan",
+          "price": "high",
+          "features": [
+            "advanced security",
+            "reporting",
+            "automation"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "basic_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_003",
+    "task_family": "dialogue_recommendation",
+    "title": "Customer asking for reporting and export",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "medium",
+        "team_size": 22,
+        "industry": "finance"
+      },
+      "customer_goal": "Need reporting and data export for monthly management reviews.",
+      "customer_objection": "We want the simplest plan that already covers our needs.",
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "reporting"
+          ]
+        },
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "reporting",
+            "data export",
+            "team management"
+          ]
+        },
+        {
+          "name": "advanced_plan",
+          "price": "high",
+          "features": [
+            "reporting",
+            "data export",
+            "advanced analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "growth_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_004",
+    "task_family": "dialogue_recommendation",
+    "title": "Security-focused enterprise buyer",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "high",
+        "team_size": 60,
+        "industry": "healthcare"
+      },
+      "customer_goal": "Need advanced security and reporting for a large organization.",
+      "customer_objection": "We need reliability more than cost savings.",
+      "options": [
+        {
+          "name": "basic_plan",
+          "price": "low",
+          "features": [
+            "reporting"
+          ]
+        },
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "reporting",
+            "team management"
+          ]
+        },
+        {
+          "name": "enterprise_plan",
+          "price": "high",
+          "features": [
+            "advanced security",
+            "reporting",
+            "custom analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "enterprise_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_005",
+    "task_family": "dialogue_recommendation",
+    "title": "Nonprofit customer avoiding overbuying",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "medium",
+        "team_size": 14,
+        "industry": "nonprofit"
+      },
+      "customer_goal": "Need task tracking and team management for volunteers.",
+      "customer_objection": "We do not want to pay for analytics or automation we will never use.",
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "task tracking"
+          ]
+        },
+        {
+          "name": "team_plan",
+          "price": "medium",
+          "features": [
+            "task tracking",
+            "team management"
+          ]
+        },
+        {
+          "name": "advanced_plan",
+          "price": "high",
+          "features": [
+            "task tracking",
+            "team management",
+            "automation"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "team_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dec_006",
+    "task_family": "decision_making",
+    "title": "Municipality workflow tool choice",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 40,
+        "budget": "medium",
+        "industry": "public sector"
+      },
+      "needs": [
+        "reporting",
+        "advanced security"
+      ],
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "reporting"
+          ]
+        },
+        {
+          "name": "secure_plan",
+          "price": "medium",
+          "features": [
+            "reporting",
+            "advanced security"
+          ]
+        },
+        {
+          "name": "enterprise_plan",
+          "price": "high",
+          "features": [
+            "reporting",
+            "advanced security",
+            "custom analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "secure_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dec_007",
+    "task_family": "decision_making",
+    "title": "University lab task system",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 9,
+        "budget": "low",
+        "industry": "education"
+      },
+      "needs": [
+        "task tracking",
+        "team management"
+      ],
+      "options": [
+        {
+          "name": "basic_plan",
+          "price": "low",
+          "features": [
+            "task tracking"
+          ]
+        },
+        {
+          "name": "team_plan",
+          "price": "medium",
+          "features": [
+            "task tracking",
+            "team management"
+          ]
+        },
+        {
+          "name": "analytics_plan",
+          "price": "high",
+          "features": [
+            "task tracking",
+            "team management",
+            "custom analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "team_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dec_008",
+    "task_family": "decision_making",
+    "title": "Export-heavy logistics team",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 25,
+        "budget": "medium",
+        "industry": "logistics"
+      },
+      "needs": [
+        "data export",
+        "reporting"
+      ],
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "reporting"
+          ]
+        },
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "data export",
+            "reporting"
+          ]
+        },
+        {
+          "name": "advanced_plan",
+          "price": "high",
+          "features": [
+            "data export",
+            "reporting",
+            "automation"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "growth_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dec_009",
+    "task_family": "decision_making",
+    "title": "Security-first hospital admin",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 50,
+        "budget": "high",
+        "industry": "healthcare"
+      },
+      "needs": [
+        "advanced security",
+        "team management",
+        "reporting"
+      ],
+      "options": [
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "team management",
+            "reporting"
+          ]
+        },
+        {
+          "name": "secure_plan",
+          "price": "high",
+          "features": [
+            "advanced security",
+            "team management",
+            "reporting"
+          ]
+        },
+        {
+          "name": "enterprise_plus",
+          "price": "high",
+          "features": [
+            "advanced security",
+            "team management",
+            "reporting",
+            "custom analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "secure_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dec_010",
+    "task_family": "decision_making",
+    "title": "Small charity coordination plan",
+    "instruction": "Choose the most suitable plan for the customer based on the given needs and constraints. All required needs must be satisfied. If a plan does not include a required feature, it cannot be selected. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "team_size": 7,
+        "budget": "low",
+        "industry": "nonprofit"
+      },
+      "needs": [
+        "simple onboarding",
+        "task tracking"
+      ],
+      "options": [
+        {
+          "name": "lite_plan",
+          "price": "low",
+          "features": [
+            "simple onboarding",
+            "task tracking"
+          ]
+        },
+        {
+          "name": "team_plan",
+          "price": "medium",
+          "features": [
+            "simple onboarding",
+            "task tracking",
+            "team management"
+          ]
+        },
+        {
+          "name": "pro_plan",
+          "price": "high",
+          "features": [
+            "simple onboarding",
+            "task tracking",
+            "automation"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "lite_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_006",
+    "task_family": "dialogue_recommendation",
+    "title": "Customer wants only essential features",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "medium",
+        "team_size": 16,
+        "industry": "education"
+      },
+      "customer_goal": "Need reporting and simple onboarding for a training center.",
+      "customer_objection": "Please do not recommend extra enterprise features.",
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "simple onboarding"
+          ]
+        },
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "reporting",
+            "simple onboarding"
+          ]
+        },
+        {
+          "name": "advanced_plan",
+          "price": "high",
+          "features": [
+            "reporting",
+            "simple onboarding",
+            "advanced security"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "growth_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_007",
+    "task_family": "dialogue_recommendation",
+    "title": "Operations team needs export but not analytics",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "medium",
+        "team_size": 28,
+        "industry": "operations"
+      },
+      "customer_goal": "Need data export and reporting for weekly operations reviews.",
+      "customer_objection": "We do not need analytics or automation right now.",
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "reporting"
+          ]
+        },
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "data export",
+            "reporting"
+          ]
+        },
+        {
+          "name": "analytics_plan",
+          "price": "high",
+          "features": [
+            "data export",
+            "reporting",
+            "custom analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "growth_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_008",
+    "task_family": "dialogue_recommendation",
+    "title": "Large buyer prioritizing security",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "high",
+        "team_size": 80,
+        "industry": "finance"
+      },
+      "customer_goal": "Need advanced security and reporting for a large regulated team.",
+      "customer_objection": "Cost is acceptable if the plan is secure enough.",
+      "options": [
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "reporting",
+            "team management"
+          ]
+        },
+        {
+          "name": "secure_plan",
+          "price": "high",
+          "features": [
+            "advanced security",
+            "reporting"
+          ]
+        },
+        {
+          "name": "enterprise_plus",
+          "price": "high",
+          "features": [
+            "advanced security",
+            "reporting",
+            "custom analytics"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "secure_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_009",
+    "task_family": "dialogue_recommendation",
+    "title": "Small clinic with strict budget",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "low",
+        "team_size": 6,
+        "industry": "healthcare"
+      },
+      "customer_goal": "Need simple onboarding and task tracking for a small clinic team.",
+      "customer_objection": "Our budget is limited, so we only want essential features.",
+      "options": [
+        {
+          "name": "basic_plan",
+          "price": "low",
+          "features": [
+            "simple onboarding",
+            "task tracking"
+          ]
+        },
+        {
+          "name": "growth_plan",
+          "price": "medium",
+          "features": [
+            "simple onboarding",
+            "task tracking",
+            "reporting"
+          ]
+        },
+        {
+          "name": "enterprise_plan",
+          "price": "high",
+          "features": [
+            "simple onboarding",
+            "task tracking",
+            "advanced security"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "basic_plan",
+    "evaluation_rule": "exact_match"
+  },
+  {
+    "task_id": "dlg_010",
+    "task_family": "dialogue_recommendation",
+    "title": "Mid-size team needing collaboration",
+    "instruction": "Understand the customer need and recommend the most suitable option. All required needs must be satisfied. Do not recommend a plan with unnecessary advanced features if a simpler plan already satisfies the customer's needs. Return only the plan name.",
+    "context": {
+      "customer_profile": {
+        "budget": "medium",
+        "team_size": 24,
+        "industry": "software"
+      },
+      "customer_goal": "Need task tracking and team management for product collaboration.",
+      "customer_objection": "We do not need security-heavy enterprise features yet.",
+      "options": [
+        {
+          "name": "starter_plan",
+          "price": "low",
+          "features": [
+            "task tracking"
+          ]
+        },
+        {
+          "name": "team_plan",
+          "price": "medium",
+          "features": [
+            "task tracking",
+            "team management"
+          ]
+        },
+        {
+          "name": "enterprise_plan",
+          "price": "high",
+          "features": [
+            "task tracking",
+            "team management",
+            "advanced security"
+          ]
+        }
+      ]
+    },
+    "gold_answer": "team_plan",
+    "evaluation_rule": "exact_match"
+  }
+]

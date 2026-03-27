@@ -1,0 +1,9 @@
+system_type,fault_type,success
+single_agent,none,85.0
+single_agent,instruction_omission,84.0
+generator_reviewer,none,100.0
+generator_reviewer,instruction_omission,80.0
+generator_reviewer,message_corruption,81.0
+manager_expert_reviewer,none,100.0
+manager_expert_reviewer,instruction_omission,80.0
+manager_expert_reviewer,message_corruption,85.0
